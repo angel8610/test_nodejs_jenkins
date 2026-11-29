@@ -11,6 +11,7 @@ job('Aplicacion Node.js Docker DSL') {
     }
     wrappers {
         nodejs('nodejs')
+		githubPush()
     }
     steps {
         dockerBuildAndPublish {
