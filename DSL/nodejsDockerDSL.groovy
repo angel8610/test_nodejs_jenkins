@@ -23,7 +23,8 @@ job('Aplicacion Node.js Docker DSL') {
         }
     }
     publishers {
-	slackNotifier {
+		mailer('donatoangel.bautista@gmail.com', true, true)
+	/**slackNotifier {
             notifyAborted(true)
             notifyEveryFailure(true)
             notifyNotBuilt(false)
@@ -39,6 +40,6 @@ job('Aplicacion Node.js Docker DSL') {
             commitInfoChoice('NONE')
             teamDomain(null)
             authToken(null)
-        }
+        }*/
     }
 }
