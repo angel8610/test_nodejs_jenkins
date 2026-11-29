@@ -10,9 +10,9 @@ job('Aplicacion Node.js Docker DSL') {
         scm('H/7 * * * *')
 		githubPush()
     }
-    wrappers {
+    /**wrappers {
         nodejs('nodejs')
-    }
+    }*/
     steps {
         dockerBuildAndPublish {
             repositoryName('angel8610/nodejsapp')
