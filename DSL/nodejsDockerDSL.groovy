@@ -8,10 +8,10 @@ job('Aplicacion Node.js Docker DSL') {
     }
     triggers {
         scm('H/7 * * * *')
+		githubPush()
     }
     wrappers {
         nodejs('nodejs')
-		githubPush()
     }
     steps {
         dockerBuildAndPublish {
