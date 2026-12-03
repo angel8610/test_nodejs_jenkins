@@ -1,5 +1,6 @@
-job('Aplicacion Node.js Docker DSL') {
+job('Aplication NodeJS Docker DSL') {
     description('Aplicación Node JS Docker DSL para el curso de Jenkins')
+	customWorkspace('/var/jenkins_home/workspace/Aplication NodeJS Docker DSL')
     scm {
         git('https://github.com/angel8610/test_nodejs_jenkins.git', 'main') { node ->
             node / gitConfigName('angel8610')
@@ -10,9 +11,9 @@ job('Aplicacion Node.js Docker DSL') {
         scm('H/7 * * * *')
 		githubPush()
     }
-    /**wrappers {
-        nodejs('nodejs')
-    }*/
+    wrappers {
+        nodejs('NodeJS')
+    }
     steps {
         dockerBuildAndPublish {
             repositoryName('angel8610/nodejsapp')
