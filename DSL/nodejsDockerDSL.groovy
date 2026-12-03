@@ -16,7 +16,7 @@ job('Aplication NodeJS Docker DSL') {
     }
     steps {
         dockerBuildAndPublish {
-            repositoryName('angel8610/nodejsapp')
+            repositoryName('angel86/nodejsapp')
             tag('${GIT_REVISION,length=7}')
             registryCredentials('angel86')
             forcePull(false)
