@@ -1,5 +1,6 @@
-job('Aplicacion Node.js DSL') {
+job('Aplicacion NodeJS DSL') {
     description('Aplicación Node JS DSL para el curso de Jenkins')
+	customWorkspace('/var/jenkins_home/workspace/Java Maven App DSL')
     scm {
         git('https://github.com/angel8610/test_nodejs_jenkins.git', 'main') { node ->
             node / gitConfigName('angel8610')
