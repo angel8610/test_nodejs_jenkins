@@ -10,13 +10,14 @@ job('Aplicacion Node.js DSL') {
         scm('H/7 * * * *')
     }
     wrappers {
-        nodejs('nodejs')
+        nodejs('NodeJS')
     }
     steps {
         shell("npm install")
     }
     publishers {
-	slackNotifier {
+		mailer('donatoangel.bautista@gmail.com', true, true)
+		/**slackNotifier {
             notifyAborted(true)
             notifyEveryFailure(true)
             notifyNotBuilt(false)
@@ -32,6 +33,6 @@ job('Aplicacion Node.js DSL') {
             commitInfoChoice('NONE')
             teamDomain(null)
             authToken(null)
-        }
+        }*/
     }
 }
